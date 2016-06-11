@@ -1,0 +1,1 @@
+[Alternate link to get a DMR ID](http://register.ham-digital.net/)
