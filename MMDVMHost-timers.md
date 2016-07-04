@@ -9,5 +9,8 @@ The hang time is timeslot specific. The two timeslots are handled separately so 
 
  The **ModeHang** parameter then controls how long the repeater remains locked onto the current mode. (DMR / Dstar / YSF) . After the **ModeHang** period has expired the repeater will accept any mode. 
  
-
  Colin G4EML
+
+ It makes no sense to have the DMR transmitter on when the repeater is not in DMR mode. Therefore the DMR transmitter hang time must be the same or less than the **ModeHang** time.
+
+Jonathan  G4KLX
