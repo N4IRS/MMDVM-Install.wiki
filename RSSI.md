@@ -4,7 +4,7 @@ What I’ve done is add a linear interpolator which converts the input RSSI to t
 
 This new file is simply a list of raw RSSI values and their real world equivalents. For example:
 
-># Raw RSSI dBm
+\# Raw RSSI dBm
 
 997 -100
 1020 -95
