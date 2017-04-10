@@ -1,13 +1,8 @@
-ADC levels have overflowed
-
+    ADC levels have overflowed
 P25RX: pos/neg/centre/threshold 223 -189 17 206
-
 P25RX: sync found in Ldu pos/centre/threshold 2580 -28 184
-
 P25, LDU2 audio, errs: 131/1233
-
 P25RX: sync timed out, lost lock
-
 P25, received RF end of transmission, 2.5 seconds, BER: 3.3%
 
 If ADC overflow messages come up during normal P25 talking, the level into the modem cpu from the ZUM/NTH board is too high. It is not unusual to have it happen at the end of a PTT when you are running pretty hot receive audio.
