@@ -8,3 +8,7 @@ A good way to tell if this is the problem is to transmit with 2 radios at the sa
 A low RX level in MMDVM.ini brings low ADC overflow point regardless of the pot setting, so keep it high.
 
 Colin G4EML
+
+Problems with idle wakeup in general are due to RX centre offset. You could try the new "RX DC Offset" parameter in MMDVM.ini, try to update to the latest MMDVMHost and MMDVM firmware.
+
+Regards, CA6JAU.
